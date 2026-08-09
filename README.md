@@ -12,3 +12,9 @@ A tiny sandbox repo for practicing the GitHub pull request workflow with Claude 
 python greet.py
 python greet.py Ada
 ```
+
+## Tests
+
+```bash
+python -m unittest test_greet.py
+```
